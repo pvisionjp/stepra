@@ -15,10 +15,10 @@
   - email: power-up-support at pvison.jp
 
 ## Release Notes
-- 1.9.1 (2026/12/12)
+- 1.9.2 (2026/12/12)
   - Improved the behavior of transitioning from Pro to Free with multiple worklfows.
 - 1.8.1 (2026/12/11)
-  - Changed the payment service from Lemon Squeezy to Stripe.
+  - Changed the payment service from Lemon Squeezy to Link/Stripe.
 - 1.8.0 (2026/11/13)
   - Support loading a sample workflow.
 - 1.7.0 (2026/11/01)
