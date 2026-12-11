@@ -16,7 +16,7 @@
 
 ## Release Notes
 - 1.8.1 (2026/12/11)
-  - Changed the payment service from Lemon Squeezy to Stripe
+  - Changed the payment service from Lemon Squeezy to Stripe.
 - 1.8.0 (2026/11/13)
   - Support loading a sample workflow.
 - 1.7.0 (2026/11/01)
